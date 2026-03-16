@@ -1,0 +1,14 @@
+# Java derlenmiş dosyaları
+*.class
+
+# Klasörler
+bin/
+target/
+.settings/
+
+# Proje dosyaları
+.project
+.classpath
+
+# Oyun log dosyası
+sim.txt
